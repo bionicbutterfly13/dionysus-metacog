@@ -1,17 +1,15 @@
 # Cross-Package Boundary Map
 
 This map records the current source-of-truth boundary for Dionysus
-Metacognition against the adjacent packages Dr. Mani asked us to keep clean:
+Metacognition against its adjacent packages:
 Autonoesis, Elume, Sakshi, and linoss-dynamics.
 
-Scan scope for this pass:
+Scan scope for this pass. Paths start with the repository name:
 
-- `/Volumes/Asylum/dev/elume`
-- `/Volumes/Asylum/dev/autonoesis`
-- `/Volumes/Asylum/dev/sakshi`
-- `/Volumes/Asylum/dev/linoss-dynamics`
-
-No `Sync` or `sync` directories were accessed.
+- `elume`
+- `autonoesis`
+- `sakshi`
+- `linoss-dynamics`
 
 ## Decision Summary
 
@@ -56,16 +54,16 @@ meta-awareness, agency, ownership, and lightweight self-model provenance.
 
 Evidence:
 
-- `/Volumes/Asylum/dev/autonoesis/README.md` declares the package as a self-model
+- `autonoesis/README.md` declares the package as a self-model
   and autonoetic cognition toolkit.
-- `/Volumes/Asylum/dev/autonoesis/docs/prd.md` frames the product around
+- `autonoesis/docs/prd.md` frames the product around
   phenomenological self-modeling.
-- `/Volumes/Asylum/dev/autonoesis/src/autonoesis/inference/meta_awareness.py`
+- `autonoesis/src/autonoesis/inference/meta_awareness.py`
   owns meta-awareness inference.
-- `/Volumes/Asylum/dev/autonoesis/src/autonoesis/feelings/metacognitive_feelings.py`
+- `autonoesis/src/autonoesis/feelings/metacognitive_feelings.py`
   owns metacognitive feeling records.
-- `/Volumes/Asylum/dev/autonoesis/src/autonoesis/models/smt_constraints.py` and
-  `/Volumes/Asylum/dev/autonoesis/src/autonoesis/models/consciousness_constraints.py`
+- `autonoesis/src/autonoesis/models/smt_constraints.py` and
+  `autonoesis/src/autonoesis/models/consciousness_constraints.py`
   own self-model/transparency/opacity constraints.
 - No direct `ThoughtSeed`, `POMDP`, or `Markov blanket` symbol was found in this
   pass.
@@ -80,8 +78,8 @@ Adapter posture:
 
 Cleanup flags:
 
-- `/Volumes/Asylum/dev/autonoesis/src/autonoesis/models.py` duplicates the active
-  package directory `/Volumes/Asylum/dev/autonoesis/src/autonoesis/models/`; this
+- `autonoesis/src/autonoesis/models.py` duplicates the active
+  package directory `autonoesis/src/autonoesis/models/`; this
   is a stale-shadow risk for Autonoesis cleanup.
 - Package metadata says MIT, version `0.3.0`, Python `>=3.11`, and dependencies
   `numpy`, `pydantic`, and `scipy`.
@@ -92,18 +90,18 @@ Recommendation: optional adapter target, not a core dependency.
 
 Evidence:
 
-- `/Volumes/Asylum/dev/elume/src/elume/models/thought.py` defines immutable
+- `elume/src/elume/models/thought.py` defines immutable
   `ThoughtSeed` and related thought-layer, blanket, activation, basin, source,
   reinforcement, and spawn semantics.
-- `/Volumes/Asylum/dev/elume/src/elume/cognition/competition.py` implements
+- `elume/src/elume/cognition/competition.py` implements
   deterministic thought competition and returns EFE-style results.
-- `/Volumes/Asylum/dev/elume/src/elume/models/cognitive.py` defines
+- `elume/src/elume/models/cognitive.py` defines
   `EFEResult` and `EFEResponse`.
-- `/Volumes/Asylum/dev/elume/src/elume/cognition/priors.py` applies allow,
+- `elume/src/elume/cognition/priors.py` applies allow,
   block, boost, and suppress priors before competition.
-- `/Volumes/Asylum/dev/elume/src/elume/cognition/curiosity.py` scores ThoughtSeed
+- `elume/src/elume/cognition/curiosity.py` scores ThoughtSeed
   information gain and can convert curiosity into prior boosts.
-- `/Volumes/Asylum/dev/elume/src/elume/envelope/ops/thought_competition.py`
+- `elume/src/elume/envelope/ops/thought_competition.py`
   exposes replayable thought competition as an envelope operation.
 
 Adapter posture:
@@ -126,19 +124,19 @@ Recommendation: witness layer boundary and optional policy/gating adapter.
 
 Evidence:
 
-- `/Volumes/Asylum/dev/sakshi/README.md` and
-  `/Volumes/Asylum/dev/sakshi/docs/architecture.md` describe Sakshi as an
+- `sakshi/README.md` and
+  `sakshi/docs/architecture.md` describe Sakshi as an
   observer/witness package that checks expectations and emits signals while the
   host owns planning, memory, world models, and side effects.
-- `/Volumes/Asylum/dev/sakshi/sakshi/protocols.py` defines witness and guard
+- `sakshi/sakshi/protocols.py` defines witness and guard
   seams such as basin hooks and write guards.
-- `/Volumes/Asylum/dev/sakshi/sakshi/meta/controller.py` runs a
+- `sakshi/sakshi/meta/controller.py` runs a
   monitor-interpret-evaluate-intend-plan-control loop over traces.
-- `/Volumes/Asylum/dev/sakshi/sakshi/models/cycle.py` includes
+- `sakshi/sakshi/models/cycle.py` includes
   `dominant_thoughtseed_id` and precision-delta style active-inference adapter
   signals.
-- `/Volumes/Asylum/dev/sakshi/sakshi/goals/graph.py`,
-  `/Volumes/Asylum/dev/sakshi/sakshi/goals/monitor.py`, and related goal modules
+- `sakshi/sakshi/goals/graph.py`,
+  `sakshi/sakshi/goals/monitor.py`, and related goal modules
   support audit/lifecycle surfaces, not host agenda ownership.
 
 Adapter posture:
@@ -161,19 +159,19 @@ Recommendation: numerical substrate and optional dynamics adapter.
 
 Evidence:
 
-- `/Volumes/Asylum/dev/linoss-dynamics/src/linoss_dynamics/solver.py` implements
+- `linoss-dynamics/src/linoss_dynamics/solver.py` implements
   oscillator stepping, full trajectory scans, energy, energy deltas, and
   convergence windows.
-- `/Volumes/Asylum/dev/linoss-dynamics/src/linoss_dynamics/stability.py`
+- `linoss-dynamics/src/linoss_dynamics/stability.py`
   implements stability constraints and maps eigenvalues to frequency/damping.
-- `/Volumes/Asylum/dev/linoss-dynamics/src/linoss_dynamics/filters.py`
+- `linoss-dynamics/src/linoss_dynamics/filters.py`
   implements Kalman filtering and RTS smoothing.
-- `/Volumes/Asylum/dev/linoss-dynamics/src/linoss_dynamics/fit.py` fits
+- `linoss-dynamics/src/linoss_dynamics/fit.py` fits
   oscillator state-space model parameters.
-- `/Volumes/Asylum/dev/linoss-dynamics/src/linoss_dynamics/continuous.py`
+- `linoss-dynamics/src/linoss_dynamics/continuous.py`
   handles exact damped oscillator stepping over irregular time intervals.
-- `/Volumes/Asylum/dev/linoss-dynamics/README.md` and
-  `/Volumes/Asylum/dev/linoss-dynamics/docs/architecture.md` explicitly keep
+- `linoss-dynamics/README.md` and
+  `linoss-dynamics/docs/architecture.md` explicitly keep
   active-inference runtimes, metacognitive policy, event buses, graph databases,
   and host adapters outside the core.
 
