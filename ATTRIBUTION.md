@@ -8,8 +8,7 @@ the local Thoughtseeds Vipassana prototype.
 
 The local prototype audited during cleanup is:
 
-- Repository: `/Volumes/Asylum/repos/thoughtseeds_vipassana`
-- Remote: `https://github.com/prakash-kavi/thoughtseeds_vipassana.git`
+- Repository: `https://github.com/prakash-kavi/thoughtseeds_vipassana.git`
 - Paper: "Thoughtseeds Framework: A Hierarchical and Agentic Framework for
   Investigating Thought Dynamics in Meditative States"
 - Citation recorded in the prototype README:
